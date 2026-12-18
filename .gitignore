@@ -19,3 +19,6 @@ app/build/
 captures/
 .externalNativeBuild/
 .cxx/
+
+# 本地预览用临时服务器
+serve.js

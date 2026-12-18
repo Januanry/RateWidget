@@ -37,7 +37,11 @@ object RateRepository {
             val keys = ratesObj.keys()
             while (keys.hasNext()) {
                 val key = keys.next()
-                map[key] = ratesObj.getDouble(key)
+                // 接口返回的是「1 基准货币 = value 目标货币」，例如 from=CNY&to=USD 时
+                // value=0.149 表示 1 元 = 0.149 美元。界面要显示「1 美元 = X 元」，
+                // 因此这里取倒数，得到 1 美元 = 6.7051 元。
+                val value = ratesObj.getDouble(key)
+                map[key] = if (value != 0.0) 1.0 / value else 0.0
             }
             // 基准货币兑换自己永远是 1
             map[base] = 1.0
