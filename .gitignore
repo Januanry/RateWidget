@@ -1,0 +1,21 @@
+# 本地 SDK 路径（含本机隐私，切勿上传）
+local.properties
+
+# 构建产物
+build/
+app/build/
+*.apk
+
+# Gradle / Kotlin 缓存
+.gradle/
+.kotlin/
+
+# IDE 配置
+.idea/
+*.iml
+.DS_Store
+
+# 其他
+captures/
+.externalNativeBuild/
+.cxx/
