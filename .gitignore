@@ -22,3 +22,10 @@ captures/
 
 # 本地预览用临时服务器
 serve.js
+
+# 签名密钥和密码（绝对不能上传！丢失后无法更新已上架应用）
+keystore/
+
+# 素材生成用的临时 HTML
+docs/icon.html
+docs/screens.html
