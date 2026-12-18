@@ -14,6 +14,12 @@ European Central Bank (ECB) data — no registration, no API key required. Works
 **Keywords / 关键词:** exchange rate, currency converter, home screen widget, appwidget, daily update,
 Android, Kotlin, WorkManager, ECB, 汇率, 货币换算, 桌面小组件, 每日更新
 
+## 界面预览 / Screenshots
+
+![汇率小组件界面预览：App 设置页与桌面小组件](preview.png)
+
+> 上图由工程内真实布局代码还原，数字取自欧洲央行真实汇率（2026-12-17）。
+
 ---
 
 ## 它是怎么工作的
