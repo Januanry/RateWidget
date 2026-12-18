@@ -1,7 +1,18 @@
 # 每日汇率桌面小组件（Android）
+# Daily Exchange Rate Widget for Android
 
-一个极简的安卓 App：用户在设置页选择关注的 1~2 种货币，App 每天联网自动更新汇率，
+[![Android](https://img.shields.io/badge/platform-Android-green.svg)](https://www.android.com/)
+[![Kotlin](https://img.shields.io/badge/language-Kotlin-purple.svg)](https://kotlinlang.org/)
+
+**EN:** A minimal Android app that lets you pick 1-2 currencies and shows their daily exchange rates
+right on your home-screen widget. Rates are auto-updated every day via WorkManager using free
+European Central Bank (ECB) data — no registration, no API key required. Works offline with cached data.
+
+**中文：** 一个极简的安卓 App：用户在设置页选择关注的 1~2 种货币，App 每天联网自动更新汇率，
 并在手机桌面小组件上显示结果。数据源为欧洲央行（ECB）的公开汇率，免费、无需注册、无需 API Key。
+
+**Keywords / 关键词:** exchange rate, currency converter, home screen widget, appwidget, daily update,
+Android, Kotlin, WorkManager, ECB, 汇率, 货币换算, 桌面小组件, 每日更新
 
 ---
 
